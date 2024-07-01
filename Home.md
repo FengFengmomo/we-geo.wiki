@@ -13,6 +13,7 @@ Welcome to the we-geo wiki!
 * Get rastered model
 * Highlight model
 * Add model by click
+* Rain,Snow,Water and so on
 
 ### Features
 * Wait for a moment......
